@@ -13,7 +13,7 @@ const projectsData = [
     video: "",
     image:  TrueBook,
     github: "https://github.com/vansh-verma-dev/Truebook",
-    live: "",
+    live: "https://truebook-one.vercel.app",
   },
  
   {
@@ -26,7 +26,7 @@ const projectsData = [
     video: "",
     image: GoRivo,
     github: "https://github.com/vansh-verma-dev/GoRivo",
-    live: "",
+    live: "https://go-rivo.vercel.app",
   },
     {
     id: 3,
