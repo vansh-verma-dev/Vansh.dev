@@ -9,14 +9,7 @@ import cv from "../assits/Vansh_Verma_MERN_CV.pdf";
 
 
 function HeroSection() {
-  const frontend = ["HTML", "CSS", "JavaScript", "React.js", "Tailwind", "Bootstrap"];
-  const backend = ["Node.js", "Express.js", "MongoDB", "REST API", "JWT"];
-
-  const card =
-    "w-60 p-5 rounded-2xl border border-white/10 bg-gradient-to-br from-white/10 to-white/[0.02] backdrop-blur shadow-2xl shadow-black/40";
-  const chip =
-    "text-xs px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300";
-
+  
   return (
     <section className="relative w-full min-h-screen pt-20 bg-gray-950 text-white overflow-hidden flex items-center justify-center">
       <style>{`
@@ -42,49 +35,7 @@ function HeroSection() {
       {/* Background glow */}
       <div className="glow absolute w-96 h-96 bg-amber-400/20 rounded-full blur-3xl"></div>
 
-      {/* Left card - Frontend */}
-      <div className="hidden xl:block absolute left-8 2xl:left-24 top-1/3 z-10">
-        <div className={`${card} float-a -rotate-6`}>
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-11 h-11 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-lg">
-              <FaLaptopCode />
-            </div>
-            <div>
-              <p className="font-semibold leading-tight">Frontend</p>
-              <p className="text-xs text-gray-400">Clean & responsive UI</p>
-            </div>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {frontend.map((item) => (
-              <span key={item} className={chip}>
-                {item}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Right card - Backend */}
-      <div className="hidden xl:block absolute right-8 2xl:right-24 top-1/2 z-10">
-        <div className={`${card} float-b rotate-6`}>
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-11 h-11 rounded-xl bg-amber-400/15 text-amber-400 flex items-center justify-center text-lg">
-              <FaServer />
-            </div>
-            <div>
-              <p className="font-semibold leading-tight">Backend</p>
-              <p className="text-xs text-gray-400">Secure & scalable APIs</p>
-            </div>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {backend.map((item) => (
-              <span key={item} className={chip}>
-                {item}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
+  
 
       {/* Center content */}
       <div className="relative z-10 text-center px-6 max-w-3xl">
