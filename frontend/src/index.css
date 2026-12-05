@@ -1,14 +1,25 @@
 @import "tailwindcss";
 
-* {
-  box-sizing: border-box;
+@theme {
+  --font-sans: "Manrope", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-brand: #d2562a;
+  --animate-marquee: marquee 25s linear infinite;
+  --animate-rise: rise 0.8s ease both;
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
+body { background: #000; color: #fff; font-family: var(--font-sans); }
+section { scroll-margin-top: 80px; }
 
-body {
- background-color: black;
-  font-family: Arial, sans-serif;
+.glow { background: radial-gradient(ellipse at center, rgba(210,86,42,.25), transparent 65%); }
+.grid-lines {
+  background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
 }
+.outline-text { color: transparent; -webkit-text-stroke: 1px #444; transition: -webkit-text-stroke-color .4s; }
+.outline-text:hover { -webkit-text-stroke-color: #d2562a; }

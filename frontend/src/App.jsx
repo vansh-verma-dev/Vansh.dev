@@ -1,29 +1,25 @@
-import { useState } from "react";
-import { Routes, Route } from "react-router-dom";
-import Splash from "./components/Splash";
-import HomePage from "./page/HomePage";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Marquee from "./components/Marquee";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import CTA from "./components/CTA";
+import Footer from "./components/Footer";
 
-
-function App() {
- 
-  const [showSplash, setShowSplash] = useState(
-    () => !sessionStorage.getItem("splashShown")
-  );
-
-  const handleFinish = () => {
-    sessionStorage.setItem("splashShown", "true");
-    setShowSplash(false);
-  };
-
-  if (showSplash) {
-    return <Splash onFinish={handleFinish} />;
-  }
-
+export default function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage/>} />
-    </Routes>
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <Marquee />
+        <About />
+        <Skills />
+        <Projects />
+        <CTA />
+      </main>
+      <Footer />
+    </>
   );
 }
-
-export default App;
